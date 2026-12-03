@@ -16,6 +16,7 @@ Trabajo con datos: los limpio, los analizo y los convierto en gráficos que ayud
 ## Proyectos
 
 - **[Censo de salud escolar](https://github.com/carolina897/tesis-censo):** sistema web y móvil para el Centro de Salud Chambo. Reemplaza fichas de papel.
+- **[Empleo protegido en Ecuador](https://github.com/carolina897/empleo-protegido-ecuador):** análisis en R de la encuesta ENEMDU 2025 (83.087 asalariados). Trabajo en equipo de dos personas.
 
 ## Formación
 
