@@ -4,7 +4,7 @@
 
 Trabajo con datos: los limpio, los analizo y los convierto en gráficos que ayudan a decidir. También desarrollo aplicaciones web y móviles y enseño tecnología.
 
-📍 Riobamba, Ecuador · Disponible de inmediato · Presencial en Quito o Riobamba, híbrido o remoto
+📍 Riobamba, Ecuador · Disponible de inmediato · Presencial, híbrido o remoto
 
 ## Con qué trabajo
 
